@@ -1,1 +1,17 @@
-Welcome to the PGSGP wiki!
+# Setup
+* Android setup
+* Godot setup
+
+# Supported features
+* Google Play Game Services availability
+* Sign-in/Sign out
+* Achievements
+* Leaderboards
+* Events
+* Player Stats
+* Player Info
+* Saved Games
+
+#Other
+* Troubleshooting
+* Development
