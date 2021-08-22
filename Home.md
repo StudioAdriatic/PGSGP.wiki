@@ -1,5 +1,5 @@
 # Setup
-* Android setup
+* [Android Setup](https://github.com/StudioAdriatic/PGSGP/wiki/Android-Setup)
 * Godot setup
 
 # Supported features
