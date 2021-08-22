@@ -1,4 +1,3 @@
-#### Saved Games
 ##### Save game snapshot
 ```gdscript
 var data_to_save: Dictionary = {
