@@ -10,7 +10,7 @@
 * Events
 * Player Stats
 * Player Info
-* Saved Games
+* Save Games
 
 #Other
 * Troubleshooting
