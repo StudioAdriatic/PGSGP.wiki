@@ -12,6 +12,6 @@
 * [Player Info](https://github.com/StudioAdriatic/PGSGP/wiki/Player-Info)
 * [Save Games](https://github.com/StudioAdriatic/PGSGP/wiki/Save-Games)
 
-#Other
+# Other
 * [Troubleshooting](https://github.com/StudioAdriatic/PGSGP/wiki/Troubleshooting)
 * [Development](https://github.com/StudioAdriatic/PGSGP/wiki/Development)
